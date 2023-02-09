@@ -1,1 +1,1 @@
-Welcome to the timeweb-cloud wiki!
+Схемы OpenAPI -> https://github.com/LulzLoL231/timeweb-cloud/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D1%8B-OpenAPI
